@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	 <title> my first page </title>
+	  <meta charset="UTF-8">
+   	 <meta name ="viewport" content="width= device-width,initial-scale=1.0">
+   	 <meta http-equiv ="X-UA-Compatible" content="ie-edge">
+<style>
+   .container{
+	     display:grid;
+	      grid-template-columns:3fr 1fr;
+	     grid-template-rows:  80px 1fr 60px;
+	    grid-template-areas:
+	    "header header"
+                         " content sidebar"
+	    "footer footer";
+	      height:100vh;
+}
+
+	     
+	.header{
+	                 grid-area:header;
+	  	 background-color:blue;
+		
+}
+		.sidebar{
+	                 grid-area:sidebar;
+	  	 background-color:green;
+		
+}	
+		.content{
+	                 grid-area:content;
+	  	 background-color:yellow;
+		
+}
+	.footer{
+	                 grid-area:footer;
+	  	 background-color:red;
+		
+}
+	
+</style>        
+</head>
+              
+<body>
+    	 <header>
+          	            <h1> grid Contaner Basics </h1>
+   	 </header>
+	
+    	<main>
+     		 <div class=" container">
+                                           <div class="header">header</div>
+		 <div class="sidebar">sidebar</div>
+		 <div class="content">content</div>
+		 <div class="footer">footer</div>
+		</div>
+		
+ 		
+		
+		
+
+
+				
+		
+    	</main>
+     
+   	 <footer>
+   	    	 <p> my website </p>
+  	 </footer>
